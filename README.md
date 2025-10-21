@@ -126,9 +126,6 @@ mvnw.cmd test
 
 # Run all tests (Linux/Mac)
 ./mvnw test
-
-# Run with coverage
-mvnw.cmd test jacoco:report
 ```
 
 ## API Documentation
